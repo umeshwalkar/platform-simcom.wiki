@@ -33,8 +33,10 @@ Rebuilt IntelliSense Index (once)
 **Clean**
 * open "powershell" terminal and run "./SIM868M32.bat clean"
 
-**Upoald**
-* not supported yet
+**Upload**
+* uploading through platformio is not supported yet.
+* download flahser tool from [here](https://github.com/umeshwalkar/LIB/raw/master/simcom/SIM800_Series_download_Tools_Customer_v1.19.zip)
+* browse **SIM868M32_EAT.cfg** file from project folder->core->SIM868M32_EMBEDDEDAT(or likewise) and flash it.
 
 Enjoy...
 
