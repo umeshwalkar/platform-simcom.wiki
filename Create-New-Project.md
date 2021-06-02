@@ -41,7 +41,7 @@ Rebuilt IntelliSense Index (once)
 Enjoy...
 
 >Note: Primary objectives of this project is to add multiple simcom modules and integrate with paltformio for easy build.
-With the python script we can have better integration for build, clean and upload processes like [Georgi Angelov](https://github.com/Wiz-IO) has done.
+With the python script we can have better integration for build, clean and upload processes.
 but I am not good in python or makefile scripting.
 If any one want to take that opportunity I would like to highlight his work on this repository. 
 
